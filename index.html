@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cossio Ingenieros</title>
-<meta name="claude:search" content="Sitio web de Cossio Ingenieros, una empresa colombiana que hace software para pymes, contadores y juegos móviles. Presenta sus herramientas: facturación electrónica desde Excel, simulador de renta, consulta de terceros en el RUES, aplicaciones a la medida y el juego Tubitos. Fondo azul oscuro con el logo de la marca y datos de contacto.">
-<meta name="description" content="Software a la medida para pymes y contadores en Colombia: facturación electrónica desde Excel, simulador de renta, consulta de terceros en el RUES y aplicaciones a la medida. Creadores del juego Tubitos.">
+<meta name="claude:search" content="Sitio web de Cossio Ingenieros, una empresa colombiana que hace software para pymes, contadores y juegos móviles. Presenta sus herramientas: facturación electrónica desde Excel, simulador de renta, consulta de terceros en el RUES, aplicaciones a la medida y sus juegos para Android: Tubitos, Abismo Estelar, Los Puentes del Hades y Ruta de Combustible. Fondo azul oscuro con el logo de la marca y datos de contacto.">
+<meta name="description" content="Software a la medida para pymes y contadores en Colombia: facturación electrónica desde Excel, simulador de renta, consulta de terceros en el RUES y aplicaciones a la medida. Creadores de los juegos Tubitos, Abismo Estelar, Los Puentes del Hades y Ruta de Combustible.">
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
@@ -37,7 +37,7 @@ h1,h2,h3{line-height:1.08;margin:0}
 @media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:10px}.hero img{max-width:230px;grid-row:1}.nav nav{display:none}.btn.alt{margin:10px 0 0}}
 </style>
 <header class="top">
- <div class="wrap nav"><b>Cossio Ingenieros</b><nav><a href="#herramientas">Herramientas</a><a href="#tubitos">Tubitos</a><a href="#contacto">Contacto</a></nav></div>
+ <div class="wrap nav"><b>Cossio Ingenieros</b><nav><a href="#herramientas">Herramientas</a><a href="#tubitos">Tubitos</a><a href="#juegos">Juegos</a><a href="#contacto">Contacto</a></nav></div>
  <div class="wrap hero">
   <div>
    <h1>Software que le quita trabajo manual a tu negocio</h1>
@@ -102,6 +102,45 @@ h1,h2,h3{line-height:1.08;margin:0}
 </section>
 
 <style>
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.gcard{display:flex;flex-direction:column;border-radius:18px;overflow:hidden;text-decoration:none;color:#fff;box-shadow:0 12px 30px rgba(3,28,76,.18)}
+.gcard .gtop{display:flex;align-items:center;gap:14px;padding:20px 20px 12px}
+.gcard .gtop img{width:64px;height:64px;border-radius:16px;flex:none}
+.gcard h3{font-size:21px;margin:0}
+.gcard p{margin:0;padding:0 20px 14px;font-size:16px;opacity:.85}
+.gcard .gshots{display:flex;gap:8px;padding:0 20px 20px}
+.gcard .gshots img{width:calc((100% - 16px)/3);aspect-ratio:9/16;object-fit:cover;border-radius:10px}
+.gcard .glinks{margin-top:auto;padding:12px 20px;background:rgba(0,0,0,.22);font-size:15px;font-weight:600}
+.gcard:hover .glinks{background:rgba(0,0,0,.32)}
+</style>
+<section class="sec" id="juegos">
+ <div class="wrap">
+  <h2>Más juegos</h2>
+  <p class="lead">Juegos para Android que se juegan sin internet y solo muestran anuncios cuando tú decides verlos a cambio de un premio.</p>
+  <div class="games">
+   <a class="gcard" href="abismo-estelar/" style="background:linear-gradient(160deg,#173a7a,#02040a)">
+    <div class="gtop"><img src="img/abismo-estelar.png" alt="" width="64" height="64"><h3>Abismo Estelar</h3></div>
+    <p>Acción espacial en 3D: esquiva asteroides, mejora tu nave y vence a jefes colosales.</p>
+    <div class="gshots"><img src="img/abismo-estelar_1.webp" alt="" loading="lazy"><img src="img/abismo-estelar_2.webp" alt="" loading="lazy"><img src="img/abismo-estelar_3.webp" alt="" loading="lazy"></div>
+    <span class="glinks">Muy pronto en Google Play · Ver juego →</span>
+   </a>
+   <a class="gcard" href="puentes-del-hades/" style="background:linear-gradient(160deg,#2a7aa0,#0c2230)">
+    <div class="gtop"><img src="img/puentes-del-hades.png" alt="" width="64" height="64"><h3>Los Puentes del Hades</h3></div>
+    <p>Lógica con historia: cruza cada puente una sola vez en mapas de 14 épocas.</p>
+    <div class="gshots"><img src="img/puentes-del-hades_1.webp" alt="" loading="lazy"><img src="img/puentes-del-hades_2.webp" alt="" loading="lazy"><img src="img/puentes-del-hades_3.webp" alt="" loading="lazy"></div>
+    <span class="glinks">Muy pronto en Google Play · Ver juego →</span>
+   </a>
+   <a class="gcard" href="ruta-de-combustible/" style="background:linear-gradient(160deg,#1b2a55,#050816)">
+    <div class="gtop"><img src="img/ruta-de-combustible.png" alt="" width="64" height="64"><h3>Ruta de Combustible</h3></div>
+    <p>Rompecabezas de tuberías: lleva el combustible a la nave antes de que el planeta estalle.</p>
+    <div class="gshots"><img src="img/ruta-de-combustible_1.webp" alt="" loading="lazy"><img src="img/ruta-de-combustible_2.webp" alt="" loading="lazy"><img src="img/ruta-de-combustible_3.webp" alt="" loading="lazy"></div>
+    <span class="glinks">Muy pronto en Google Play · Ver juego →</span>
+   </a>
+  </div>
+ </div>
+</section>
+
+<style>
 .contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
 .contact .card b{display:block;font-size:22px;margin-top:6px;overflow-wrap:anywhere}
 .contact .card span{color:var(--soft);font-size:15px}
@@ -126,7 +165,7 @@ footer img{height:92px;width:auto}
 </style>
 <footer>
  <div class="wrap">
-  <div>© 2026 Cossio Ingenieros · Colombia<br><a href="tubitos/privacidad.html">Política de privacidad de Tubitos</a></div>
+  <div>© 2026 Cossio Ingenieros · Colombia<br>Políticas de privacidad: <a href="tubitos/privacidad.html">Tubitos</a> · <a href="abismo-estelar/privacidad.html">Abismo Estelar</a> · <a href="puentes-del-hades/privacidad.html">Los Puentes del Hades</a> · <a href="ruta-de-combustible/privacidad.html">Ruta de Combustible</a></div>
   <img src="img/logo.webp" alt="Cossio Ingenieros" width="99" height="92">
  </div>
 </footer>

@@ -3,7 +3,11 @@
 El sitio queda en una dirección como `https://cossioingenieros.github.io`. Esa dirección sirve para tres cosas:
 
 1. La página pública de la empresa.
-2. La política de privacidad de Tubitos, que pide Google Play: `https://cossioingenieros.github.io/tubitos/privacidad.html`
+2. Las políticas de privacidad que pide Google Play, una por juego:
+   - Tubitos: `https://cossioingenieros.github.io/tubitos/privacidad.html`
+   - Abismo Estelar: `https://cossioingenieros.github.io/abismo-estelar/privacidad.html`
+   - Los Puentes del Hades: `https://cossioingenieros.github.io/puentes-del-hades/privacidad.html`
+   - Ruta de Combustible: `https://cossioingenieros.github.io/ruta-de-combustible/privacidad.html`
 3. El archivo `app-ads.txt` que pide AdMob, que tiene que estar en la raíz: `https://cossioingenieros.github.io/app-ads.txt`
 
 ## Paso 1. Crear la cuenta de GitHub
@@ -21,7 +25,7 @@ El sitio queda en una dirección como `https://cossioingenieros.github.io`. Esa 
 ## Paso 3. Subir los archivos
 
 1. En el repositorio recién creado, haz clic en el enlace **"uploading an existing file"**.
-2. Descomprime el .zip del sitio en tu computador. Abre la carpeta `sitio` y arrastra **todo su contenido** a la página de GitHub: `index.html`, `app-ads.txt` y las carpetas `img` y `tubitos`. No arrastres la carpeta `sitio` como tal, sino lo que tiene adentro.
+2. Descomprime el .zip del sitio en tu computador. Abre la carpeta `sitio` y arrastra **todo su contenido** a la página de GitHub: `index.html`, `app-ads.txt` y las carpetas `img`, `tubitos`, `abismo-estelar`, `puentes-del-hades` y `ruta-de-combustible`. No arrastres la carpeta `sitio` como tal, sino lo que tiene adentro.
 3. Abajo dale "Commit changes".
 
 ## Paso 4. Activar GitHub Pages
@@ -39,4 +43,4 @@ El sitio queda en una dirección como `https://cossioingenieros.github.io`. Esa 
 
 ## Para cambiar algo después
 
-En GitHub entra al archivo, toca el lápiz (Edit), haz el cambio y dale "Commit changes". En uno o dos minutos se ve en la página. Cuando Tubitos esté publicado, cambia el aviso "Muy pronto en Google Play" por el enlace de la tienda, o pásame el enlace y te dejo los archivos listos.
+En GitHub entra al archivo, toca el lápiz (Edit), haz el cambio y dale "Commit changes". En uno o dos minutos se ve en la página. Cuando cada juego esté publicado, cambia el aviso "Muy pronto en Google Play" por el enlace de la tienda, o pásame el enlace y te dejo los archivos listos.
